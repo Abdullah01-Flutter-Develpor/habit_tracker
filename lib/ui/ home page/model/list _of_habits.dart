@@ -1,0 +1,17 @@
+List<String> habits = [
+  "Drink 8 glasses of water",
+  "Morning exercise",
+  "Read for 30 minutes",
+  "Meditate for 10 minutes",
+  "Sleep before 11 PM",
+  "Wake up at 6 AM",
+  "Write a journal entry",
+  "No junk food today",
+  "Practice coding",
+  "Learn a new word",
+  "Spend 15 minutes cleaning",
+  "Walk 10,000 steps",
+  "Plan tomorrow’s tasks",
+  "Limit screen time < 2 hrs",
+  "Gratitude practice (list 3 things)",
+];
